@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selected projects from Enoch. Sample project descriptions awaiting personalization.">
+  <meta name="description" content="Selected projects">
   <meta name="robots" content="noindex">
   <title>Projects | Enoch</title>
+  <script src="scripts/theme.js"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,28 +20,36 @@
         <a href="https://www.linkedin.com/in/enochml/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="19" height="19" alt=""></a>
         <a href="https://github.com/Enoch-ml" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub"><img src="assets/icons/github.svg" width="20" height="20" alt=""></a>
       </span>
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" hidden>
+        <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.2A9 9 0 0 1 10.8 3.1a9 9 0 1 0 10.1 10.1Z"/></svg>
+      </button>
     </nav>
   </header>
   <main id="main">
     <h1>Research</h1>
     <article class="research-project">
-      <a class="project-image" href="assets/images/tissue-specific-network.png" target="_blank" rel="noopener noreferrer" aria-label="View tissue-specific network diagram at full size (opens in a new tab)">
+      <div class="project-image">
         <img src="assets/images/tissue-specific-network.png" width="478" height="493" alt="A network of connected nodes overlaid on lungs, illustrating tissue-specific gene interactions.">
-      </a>
+      </div>
       <div>
       <h2>Tissue-specific networks heterogeneously predict drug effects</h2>
-      <p>I built a pipeline to process <a href="https://giant-v2.princeton.edu/" target="_blank" rel="noopener noreferrer">GIANT2</a> gene functional networks and study their efficacy for drug effect prediction by the <a href="https://www.pathfxweb.net/" target="_blank" rel="noopener noreferrer">PathFX algorithm</a> with Dr. Jen Wilson.</p>
-      <p class="project-links"><a href="https://example.com/?project=tissue-networks&amp;resource=preprint" target="_blank" rel="noopener noreferrer">Preprint</a> | <a href="https://example.com/?project=tissue-networks&amp;resource=code" target="_blank" rel="noopener noreferrer">Code</a>
+      <p>I built a pipeline to process <a href="https://giant-v2.princeton.edu/" target="_blank" rel="noopener noreferrer">GIANT2</a> tissue-specific gene networks and study their efficacy for drug effect prediction by the <a href="https://www.pathfxweb.net/" target="_blank" rel="noopener noreferrer">PathFX algorithm</a> with Dr. Jen Wilson.</p>
+      <!--
+      <p class="project-links"><a href="https://example.com/?project=tissue-networks&amp;resource=preprint" target="_blank" rel="noopener noreferrer">Preprint</a> | <a href="https://example.com/?project=tissue-networks&amp;resource=code" target="_blank" rel="noopener noreferrer">Code</a></p>
+      -->
       </div>
     </article>
     <article class="research-project">
-      <a class="project-image" href="assets/images/drug-grouped-cross-validation.png" target="_blank" rel="noopener noreferrer" aria-label="View drug-grouped cross-validation diagram at full size (opens in a new tab)">
+      <div class="project-image">
         <img src="assets/images/drug-grouped-cross-validation.png" width="604" height="603" alt="Drug-by-gene matrix with drugs A through H assigned to training and drugs I and J held out for testing in drug-grouped cross-validation.">
-      </a>
+      </div>
       <div>
       <h2>Drug and gene embeddings aren't very good for transcriptional response prediction</h2>
       <p>I studied how well drug chemical structure embeddings (ECFP4) and gene function embeddings (GeOKG) can predict transcription on their own with Dr. Aaron Meyer. Turns out, not that well.</p>
-      <p class="project-links"><a href="https://example.com/?project=drug-gene-embeddings&amp;resource=preprint" target="_blank" rel="noopener noreferrer">Preprint</a> | <a href="https://example.com/?project=drug-gene-embeddings&amp;resource=code" target="_blank" rel="noopener noreferrer">Code</a>
+      <!--
+      <p class="project-links"><a href="https://example.com/?project=drug-gene-embeddings&amp;resource=preprint" target="_blank" rel="noopener noreferrer">Preprint</a> | <a href="https://example.com/?project=drug-gene-embeddings&amp;resource=code" target="_blank" rel="noopener noreferrer">Code</a></p>
+      -->
       </div>
     </article>
     
@@ -56,10 +65,15 @@
 
 
     <h1>Miscellaneous</h1>
-    <article>
+    <article class="research-project">
+      <div class="project-image">
+        <img src="assets/images/cjk.png" width="685" height="619" alt="Korean, Chinese, and Japanese characters representing the languages supported by lang.">
+      </div>
+      <div>
       <h2>lang</h2>
       <p>A language learning tool I built when I was taking Chinese classes at UCLA, but I extended it to Korean and Japanese.</p>
-      <p class="project-links"><a href="https://enoch-ml.github.io/lang/index.html" target="_blank" rel="noopener noreferrer">Link</a> | <a href="https://github.com/Enoch-ml/lang" target="_blank" rel="noopener noreferrer">Code</a>
+      <p class="project-links"><a href="https://enoch-ml.github.io/lang/index.html" target="_blank" rel="noopener noreferrer">Link</a> | <a href="https://github.com/Enoch-ml/lang" target="_blank" rel="noopener noreferrer">Code</a></p>
+      </div>
     </article>
   </main>
 </body>
