@@ -45,6 +45,25 @@ nav a[aria-current="page"] { color: var(--heading); text-decoration: underline; 
 main { padding: 40px 0 30px; }
 h1, h2, h3 { line-height: 1.35; color: var(--heading); }
 h1 { font-size: 30px; margin: 0 0 22px; }
+.project-section + .project-section { margin-top: 36px; }
+.project-section > summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; list-style: none; cursor: pointer; }
+.project-section > summary::-webkit-details-marker { display: none; }
+.project-section > summary h1 { margin: 0; }
+.project-section > summary::after { content: ""; width: 10px; height: 10px; margin-right: 5px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); flex-shrink: 0; }
+.project-section[open] > summary::after { transform: rotate(225deg); }
+.project-section > summary:focus-visible { outline: 2px solid var(--link); outline-offset: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .project-section > summary::after { transition: transform 280ms ease; }
+  @supports (interpolate-size: allow-keywords) and selector(::details-content) {
+    .project-section { interpolate-size: allow-keywords; }
+    .project-section::details-content {
+      height: 0;
+      overflow: clip;
+      transition: height 280ms ease, content-visibility 280ms allow-discrete;
+    }
+    .project-section[open]::details-content { height: auto; }
+  }
+}
 h2 { font-size: 21px; margin: 0 0 16px; }
 h3 { font-size: 16px; margin: 0 0 5px; }
 p { margin: 0 0 18px; }
